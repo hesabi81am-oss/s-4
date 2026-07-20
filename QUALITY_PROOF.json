@@ -1,0 +1,19 @@
+{
+  "version": "6.15.0",
+  "created_at": "2026-07-20T20:45:49.873746+00:00",
+  "python": "3.12.13",
+  "source_sha256": "fae947576ad5c2c610424f3bfa8a5536962a3fbcc91192bdf94cbf3e3415bcd2",
+  "automated_tests": 78,
+  "telegram_handlers": 416,
+  "line_coverage_percent": 27,
+  "validation": {
+    "compile": true,
+    "tests": true,
+    "coverage": true,
+    "application_build": true,
+    "ruff": true,
+    "bandit": true,
+    "offline_staging_smoke": true,
+    "miniapp_javascript": true
+  }
+}

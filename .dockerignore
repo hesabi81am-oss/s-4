@@ -1,0 +1,12 @@
+*
+!.dockerignore
+!Dockerfile
+!Procfile
+!QUALITY_PROOF.json
+!RELEASE_MANIFEST.json
+!VERSION
+!railway.toml
+!requirements.txt
+!restore_runtime.py
+!sentinel_runtime.zip
+!sentinel_runtime.zip.sha256
